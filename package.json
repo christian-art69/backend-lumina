@@ -1,0 +1,13 @@
+{
+  "name": "lumina",
+  "version": "1.0.0",
+  "description": "Este proyecto es una página de aterrizaje (landing page) premium para la marca de velas \"Lumina\".",
+  "main": "script.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
